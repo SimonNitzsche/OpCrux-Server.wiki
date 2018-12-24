@@ -1,5 +1,3 @@
-Common - Platformident.hpp
-***
 Contains definitions of platforms, for usage in platform-specific code:
 * LUR_PLATFORM_WIN32
 * LUR_PLATFORM_IOS
