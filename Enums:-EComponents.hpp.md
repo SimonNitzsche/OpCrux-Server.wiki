@@ -1,1 +1,1 @@
-This is the Components enum. This contains all components and theyre respective IDs on packets. There are several hundred values, recommended action is to take a close look at the file.
+Contains `ECOMPONENT_TYPE`. This enum contains all components and theyre respective IDs on packets. There are several hundred values, recommended action is to take a close look at the file.
