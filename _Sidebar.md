@@ -5,4 +5,5 @@
 * Data Types
   * [Vector3.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/DataTypes:-Vector3.hpp)
   * [Quaternion.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/DataTypes:-Quaternion.hpp)
+  * [Position.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/DataTypes:-Position.hpp)
   * [LEGO_GUID.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/DataTypes:-LEGO_GUID.hpp)
