@@ -19,6 +19,7 @@
   * [EPropertyAchievement.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Enums:-EPropertyAchievement.hpp)
   * [EPropertyRentalTimeUnit.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Enums:-EPropertyRentalTimeUnit.hpp)
   * [ERemoteConnection.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Enums:-ERemoteConnection.hpp)
+  * [ESystem.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Enums:-ESystem.hpp)
 * Entity
   * Components
     * Interface
