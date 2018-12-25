@@ -1,4 +1,4 @@
-Each [GameObject](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Entity:-GameObject.hpp) requires components to work. Components are what defines what the object is. A list of datamined components can be found on this enum. This interface is used as a superclass for each implemented component.
+Each [GameObject](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Entity:-GameObject.hpp) requires components to work. Components are what defines what the object is. A list of datamined components can be found on this [enum](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Enums:-EComponents.hpp). This interface is used as a superclass for each implemented component.
 
 ### Methods
 * Serialize
