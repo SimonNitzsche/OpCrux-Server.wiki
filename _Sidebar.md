@@ -11,6 +11,7 @@
   * [LWOOBJID.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/DataTypes:-LWOOBJID.hpp)
 * Enums
   * [EComponents.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Enums:-EComponents.hpp)
+  * [EGameMessages.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Enums:-EGameMessages.hpp)
 * Entity
   * Components
     * Interface
