@@ -16,6 +16,7 @@
   * [EPackets.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Enums:-EPackets.hpp)
   * [EPathBehavior.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Enums:-EPathBehavior.hpp)
   * [EPathType.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Enums:-EPathType.hpp)
+  * [EPropertyAchievement.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Enums:-EPropertyAchievement.hpp)
 * Entity
   * Components
     * Interface
