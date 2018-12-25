@@ -137,38 +137,4 @@ A Vector3 is used for object positioning in the world of LEGO Universe. It consi
   * Comment: Static Vector3 that has all 3 properties with static value of 0.
 
 ### Operators
-* \+
-  * With: `Vector3`
-* \+
-  * With: `float`
-  * Comment: Adds a float to each vector axis.
-* \-
-  * With: `Vector3`
-* \-
-  * With: `float`
-  * Comment: Subtracts a float from each vector axis.
-* \*
-  * Input Type: `Vector3`
-* \*
-  * With: `float`
-  * Comment: Multiplies each axis with a float.
-* /
-  * Input Type: `Vector3`
-* /
-  * With: `float`
-  * Comment: Divides each axis with a float.
-* \+=
-  * With: `Vector3` or `float`
-* \-=
-  * With: `Vector3` or `float`
-* \*=
-  * With: `Vector3` or `float`
-* /=
-  * With: `Vector3` or `float`
-* ==
-  * With: `Vector3` or `float`
-* !=
-  * With: `Vector3` or `float`
-* \[\]
-  * With: `int`
-  * Comment: For Accessbility, array operator to access x, y and z.
+Vector3 supports the following operators: `+` (`float` and `Vector3`), `-` (`float`, `Vector3`), `*` (`float`, `Vector3`), `/` (`float`, `Vector3`), `+=` (`float`, `Vector3`), `-=` (`float`, `Vector3`), `*=` (`float`, `Vector3`), `/=` (`float`, `Vector3`), `==` (`float`, `Vector3`), `!=` (`float`, `Vector3`), `[]` (for accessbility, array operator to access x, y and z).
