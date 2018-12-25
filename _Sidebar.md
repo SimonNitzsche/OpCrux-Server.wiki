@@ -13,6 +13,7 @@
   * [EComponents.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Enums:-EComponents.hpp)
   * [EGameMessages.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Enums:-EGameMessages.hpp)
   * [EGeneralPackets.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Enums:-EGeneralPackets.hpp)
+  * [EPackets.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Enums:-EPackets.hpp)
 * Entity
   * Components
     * Interface
