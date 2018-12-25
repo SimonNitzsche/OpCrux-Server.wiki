@@ -9,3 +9,5 @@
   * [LEGO_GUID.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/DataTypes:-LEGO_GUID.hpp)
   * [ZoneInfo.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/DataTypes:-ZoneInfo.hpp)
   * [LWOOBJID.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/DataTypes:-LWOOBJID.hpp)
+* Entity
+  * [GameObject.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Entity:-GameObject.hpp)
