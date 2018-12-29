@@ -30,4 +30,4 @@
   * [LUZone.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/FileTypes:-LEGO-Universe-Zone-(.luz))
 * Game Cache
   * Interface
-    * (FastDatabase.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/GameCache-Interface:-Fast-Database-(.fdb))
+    * [FastDatabase.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/GameCache-Interface:-Fast-Database-(.fdb))
