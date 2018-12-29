@@ -26,3 +26,5 @@
     * Interface
       * [IEntityComponent.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Entity-Components-Interface:-IEntityComponent.hpp)
   * [GameObject.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/Entity:-GameObject.hpp)
+* File Types
+  * [LUZone.hpp](https://github.com/SimonNitzsche/LUReborn-Server-3.0/wiki/FileTypes:-LEGO-Universe-Zone-(.luz))
